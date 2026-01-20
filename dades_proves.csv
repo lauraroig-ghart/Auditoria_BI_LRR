@@ -1,0 +1,9 @@
+Nom,Nom_Duplicat,DNI,Email,Telefon,CP,Adreça,Preu,Comentari,Boolea,Constant,Mixt,Nuls,Data
+" Laura ",Laura,12345678A,laura@example.com,600123123,08230,"Carrer Major, 15",100,"Correcte",Sí,Fix,10,"",2023-01-01
+"Pau",Pau,12345678,correu_malament,1234,99999,"Carrer Major, 15",10000,"Error",No,Fix,abc, ,2023-01-02
+"Anna  ",Anna,87654321B,anna@example.com,600111222,08001,"Passeig Marítim|12",50,"Duplicat",Sí,Fix,20, ,2023-01-03
+"Marc",Marc,00000000T,marc@,600222333,ABCDE,"Carrer  de  Gràcia",75,"Duplicat",No,Fix,30, ,2023-01-04
+"Test",Test,11111111H,test@test.com,600333444,08230,"Test",500,"Test",Sí,Fix,40, ,2023-01-05
+"Demo",Demo,22222222J,demo@test.com,600444555,08230,"Demo",999999,"Demo",No,Fix,50, ,2023-01-06
+"Maria",Maria,33333333K,maria@example.com,600555666,08230,"Carrer Major, 15",100,"Correcte",Sí,Fix,60, ,2023-01-07
+"Joan",Joan,44444444L,joan@example.com,600666777,08230,"Carrer Major, 15",100,"Correcte",No,Fix,70, ,2023-01-08
